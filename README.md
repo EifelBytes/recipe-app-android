@@ -5,4 +5,4 @@ Installation
 New recipes
 
 blueberry cake
-bananabred
+cake
