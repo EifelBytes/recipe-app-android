@@ -2,3 +2,4 @@
 
 New Project
 Installation
+New recipes
